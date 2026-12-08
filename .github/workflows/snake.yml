@@ -1,6 +1,9 @@
 # Contribution snake — put this file at .github/workflows/snake.yml in the Arnav876/Arnav876 repo
 name: Generate Snake
 
+permissions:
+  contents: write
+
 on:
   schedule:
     - cron: "0 0 * * *"
